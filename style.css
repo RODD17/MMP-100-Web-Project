@@ -2,3 +2,42 @@ img, video{
 	max-width: 100%;
 	height: auto;
 }
+
+body{
+  background-color: 
+#43944e;
+color: 
+#d4ffd3;
+font-family: "Verdana Pro", Verdana, sans-serif;
+
+max-width: 70ch;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+h1{
+  font-size: 3rem;
+font-family: "Georgia Pro", Georgia, serif;
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: 
+#508256
+}
