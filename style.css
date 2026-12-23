@@ -5,10 +5,12 @@ img, video{
 
 body{
   background-color: 
-#43944e;
+#296031;
 color: 
 #d4ffd3;
+  font-size: 1.2rem;
 font-family: "Verdana Pro", Verdana, sans-serif;
+
 
 max-width: 70ch;
   margin-left: auto;
@@ -20,7 +22,6 @@ h1{
   font-size: 3rem;
 font-family: "Georgia Pro", Georgia, serif;
 }
-
 
 nav ul {
     list-style: none;
